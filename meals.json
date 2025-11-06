@@ -1,0 +1,546 @@
+[
+  {
+    "id": 52846,
+    "title": "Chicken & mushroom Hotpot",
+    "image": "https://www.themealdb.com/images/media/meals/uuuspp1511297945.jpg",
+    "ingredients": [
+      {
+        "name": "butter",
+        "display": "Butter - 50g"
+      },
+      {
+        "name": "onion",
+        "display": "Onion - 1 chopped"
+      },
+      {
+        "name": "mushrooms",
+        "display": "Mushrooms - 100g"
+      },
+      {
+        "name": "plain flour",
+        "display": "Plain Flour - 40g"
+      },
+      {
+        "name": "chicken stock cube",
+        "display": "Chicken Stock Cube - 1"
+      },
+      {
+        "name": "nutmeg",
+        "display": "Nutmeg - pinch"
+      },
+      {
+        "name": "mustard powder",
+        "display": "Mustard Powder - pinch"
+      },
+      {
+        "name": "chicken",
+        "display": "Chicken - 250g"
+      },
+      {
+        "name": "sweetcorn",
+        "display": "Sweetcorn - 2 Handfuls"
+      },
+      {
+        "name": "potatoes",
+        "display": "Potatoes - 2 large"
+      },
+      {
+        "name": "butter",
+        "display": "Butter - 1 knob"
+      }
+    ]
+  },
+  {
+    "id": 52940,
+    "title": "Brown Stew Chicken",
+    "image": "https://www.themealdb.com/images/media/meals/sypxpx1515365095.jpg",
+    "ingredients": [
+      {
+        "name": "chicken",
+        "display": "Chicken - 1 whole"
+      },
+      {
+        "name": "tomato",
+        "display": "Tomato - 1 chopped"
+      },
+      {
+        "name": "onions",
+        "display": "Onions - 2 chopped"
+      },
+      {
+        "name": "garlic clove",
+        "display": "Garlic Clove - 2 chopped"
+      },
+      {
+        "name": "red pepper",
+        "display": "Red Pepper - 1 chopped"
+      },
+      {
+        "name": "carrots",
+        "display": "Carrots - 1 chopped"
+      },
+      {
+        "name": "lime",
+        "display": "Lime - 1"
+      },
+      {
+        "name": "thyme",
+        "display": "Thyme - 2 tsp"
+      },
+      {
+        "name": "allspice",
+        "display": "Allspice - 1 tsp"
+      },
+      {
+        "name": "soy sauce",
+        "display": "Soy Sauce - 2 tbs"
+      },
+      {
+        "name": "cornstarch",
+        "display": "Cornstarch - 2 tsp"
+      },
+      {
+        "name": "coconut milk",
+        "display": "Coconut Milk - 2 cups"
+      },
+      {
+        "name": "vegetable oil",
+        "display": "Vegetable Oil - 1 tbs"
+      }
+    ]
+  },
+  {
+    "id": 52997,
+    "title": "Beef Banh Mi Bowls with Sriracha Mayo, Carrot & Pickled Cucumber",
+    "image": "https://www.themealdb.com/images/media/meals/z0ageb1583189517.jpg",
+    "ingredients": [
+      {
+        "name": "rice",
+        "display": "Rice - White"
+      },
+      {
+        "name": "onion",
+        "display": "Onion - 1"
+      },
+      {
+        "name": "lime",
+        "display": "Lime - 1"
+      },
+      {
+        "name": "garlic clove",
+        "display": "Garlic Clove - 3"
+      },
+      {
+        "name": "cucumber",
+        "display": "Cucumber - 1"
+      },
+      {
+        "name": "carrots",
+        "display": "Carrots - 3 oz"
+      },
+      {
+        "name": "ground beef",
+        "display": "Ground Beef - 1 lb"
+      },
+      {
+        "name": "soy sauce",
+        "display": "Soy Sauce - 2 oz"
+      }
+    ]
+  },
+  {
+    "id": 52813,
+    "title": "Kentucky Fried Chicken",
+    "image": "https://www.themealdb.com/images/media/meals/xqusqy1487348868.jpg",
+    "ingredients": [
+      {
+        "name": "chicken",
+        "display": "Chicken - 1 whole"
+      },
+      {
+        "name": "oil",
+        "display": "Oil - 2 quarts neutral frying"
+      },
+      {
+        "name": "egg white",
+        "display": "Egg White - 1"
+      },
+      {
+        "name": "flour",
+        "display": "Flour - 1 1/2 cups"
+      },
+      {
+        "name": "brown sugar",
+        "display": "Brown Sugar - 1 tablespoon"
+      },
+      {
+        "name": "salt",
+        "display": "Salt - 1 tablespoon"
+      },
+      {
+        "name": "paprika",
+        "display": "paprika - 1 tablespoon"
+      },
+      {
+        "name": "onion salt",
+        "display": "onion salt - 2 teaspoons"
+      },
+      {
+        "name": "chili powder",
+        "display": "chili powder - 1 teaspoon"
+      },
+      {
+        "name": "black pepper",
+        "display": "black pepper - 1 teaspoon"
+      },
+      {
+        "name": "celery salt",
+        "display": "celery salt - 1/2 teaspoon"
+      },
+      {
+        "name": "sage",
+        "display": "sage - 1/2 teaspoon"
+      },
+      {
+        "name": "garlic powder",
+        "display": "garlic powder - 1/2 teaspoon"
+      },
+      {
+        "name": "allspice",
+        "display": "allspice - 1/2 teaspoon"
+      },
+      {
+        "name": "oregano",
+        "display": "oregano - 1/2 teaspoon"
+      },
+      {
+        "name": "basil",
+        "display": "basil - 1/2 teaspoon"
+      },
+      {
+        "name": "marjoram",
+        "display": "marjoram - 1/2 teaspoon"
+      }
+    ]
+  },
+  {
+    "id": 52796,
+    "title": "Chicken Alfredo Primavera",
+    "image": "https://www.themealdb.com/images/media/meals/syqypv1486981727.jpg",
+    "ingredients": [
+      {
+        "name": "butter",
+        "display": "Butter - 2 tablespoons"
+      },
+      {
+        "name": "olive oil",
+        "display": "Olive Oil - 3 tablespoons"
+      },
+      {
+        "name": "chicken",
+        "display": "Chicken - 5 boneless"
+      },
+      {
+        "name": "salt",
+        "display": "Salt - 1 teaspoon"
+      },
+      {
+        "name": "squash",
+        "display": "Squash - 1 cut into 1/2-inch cubes"
+      },
+      {
+        "name": "broccoli",
+        "display": "Broccoli - 1 Head chopped"
+      },
+      {
+        "name": "mushrooms",
+        "display": "mushrooms - 8-ounce sliced"
+      },
+      {
+        "name": "pepper",
+        "display": "Pepper - 1 red"
+      },
+      {
+        "name": "onion",
+        "display": "onion - 1 chopped"
+      },
+      {
+        "name": "garlic",
+        "display": "garlic - 3 cloves"
+      },
+      {
+        "name": "red pepper flakes",
+        "display": "red pepper flakes - 1/2 teaspoon"
+      },
+      {
+        "name": "white wine",
+        "display": "white wine - 1/2 cup"
+      },
+      {
+        "name": "milk",
+        "display": "milk - 1/2 cup"
+      },
+      {
+        "name": "heavy cream",
+        "display": "heavy cream - 1/2 cup"
+      },
+      {
+        "name": "parmesan cheese",
+        "display": "Parmesan cheese - 1 cup grated"
+      },
+      {
+        "name": "bowtie pasta",
+        "display": "bowtie pasta - 16 ounces"
+      },
+      {
+        "name": "salt",
+        "display": "Salt - pinch"
+      },
+      {
+        "name": "pepper",
+        "display": "Pepper - pinch"
+      },
+      {
+        "name": "parsley",
+        "display": "Parsley - chopped"
+      }
+    ]
+  },
+  {
+    "id": 53051,
+    "title": "Nasi lemak",
+    "image": "https://www.themealdb.com/images/media/meals/wai9bw1619788844.jpg",
+    "ingredients": [
+      {
+        "name": "coconut milk",
+        "display": "Coconut Milk - 2 cups"
+      },
+      {
+        "name": "water",
+        "display": "Water - 2 cups"
+      },
+      {
+        "name": "ginger paste",
+        "display": "Ginger Paste - 1/4 tsp"
+      },
+      {
+        "name": "ginger",
+        "display": "Ginger - 1"
+      },
+      {
+        "name": "bay leaf",
+        "display": "Bay Leaf - 1"
+      },
+      {
+        "name": "rice",
+        "display": "Rice - 2 cups"
+      },
+      {
+        "name": "eggs",
+        "display": "Eggs - 4"
+      },
+      {
+        "name": "cucumber",
+        "display": "Cucumber - 1"
+      },
+      {
+        "name": "peanuts",
+        "display": "Peanuts - 1 cup"
+      },
+      {
+        "name": "anchovy fillet",
+        "display": "Anchovy Fillet - 4 oz"
+      },
+      {
+        "name": "vegetable oil",
+        "display": "Vegetable Oil - 2 tbs"
+      },
+      {
+        "name": "onion",
+        "display": "Onion - 1"
+      },
+      {
+        "name": "garlic",
+        "display": "Garlic - 3 cloves"
+      },
+      {
+        "name": "shallots",
+        "display": "Shallots - 3"
+      },
+      {
+        "name": "chilli powder",
+        "display": "Chilli Powder - 2 tsp"
+      },
+      {
+        "name": "anchovy fillet",
+        "display": "Anchovy Fillet - 4 oz"
+      },
+      {
+        "name": "sugar",
+        "display": "Sugar - 3 tbs"
+      },
+      {
+        "name": "tamarind paste",
+        "display": "Tamarind Paste - 1/3 cup"
+      }
+    ]
+  },
+  {
+    "id": 639637,
+    "title": "Classic scones",
+    "image": "https://img.spoonacular.com/recipes/639637-312x231.jpg",
+    "ingredients": [
+      {
+        "name": "milk",
+        "display": "3/4 cup milk"
+      },
+      {
+        "name": "self raising flour",
+        "display": "2 cups self raising flour"
+      },
+      {
+        "name": "strawberry jam and cream",
+        "display": "strawberry jam and cream, for serving"
+      },
+      {
+        "name": "butter",
+        "display": "50g unsalted butter, softened"
+      }
+    ]
+  },
+  {
+    "id": 652965,
+    "title": "Nasi Pudina (Mint Rice)",
+    "image": "https://img.spoonacular.com/recipes/652965-312x231.jpg",
+    "ingredients": [
+      {
+        "name": "rice - wash and drain off excess water",
+        "display": "2 cups white rice - wash and drain off excess water"
+      },
+      {
+        "name": "mint leaves",
+        "display": "1 small bunch mint leaves (1 cup)"
+      },
+      {
+        "name": "coconut milk",
+        "display": "1 cup coconut milk (can replace with cream or carton milk)"
+      },
+      {
+        "name": "salt",
+        "display": "Salt to taste"
+      },
+      {
+        "name": "water",
+        "display": "2 cups water."
+      }
+    ]
+  },
+  {
+    "id": 648742,
+    "title": "Kappa Maki",
+    "image": "https://img.spoonacular.com/recipes/648742-312x231.jpg",
+    "ingredients": [
+      {
+        "name": "japanese cucumber",
+        "display": "2 Japanese cucumber, cut into long sticks"
+      },
+      {
+        "name": "of nori",
+        "display": "4 inches sheets of nori (dried seaweed), cut half"
+      },
+      {
+        "name": "sushi rice",
+        "display": "4 cups sushi rice"
+      }
+    ]
+  },
+  {
+    "id": 658251,
+    "title": "Rice Honey Bread",
+    "image": "https://img.spoonacular.com/recipes/658251-312x231.jpg",
+    "ingredients": [
+      {
+        "name": "german #1050 flour",
+        "display": "250 grams German #1050 flour"
+      },
+      {
+        "name": "yeast",
+        "display": "5 grams Fresh yeast"
+      },
+      {
+        "name": "honey",
+        "display": "40 grams Honey"
+      },
+      {
+        "name": "round grain rice",
+        "display": "150 grams Cooked round grain rice"
+      },
+      {
+        "name": "milk at 20c/68f",
+        "display": "150 grams Milk at 20C/68F"
+      },
+      {
+        "name": "salt",
+        "display": "1 teaspoon Salt"
+      }
+    ]
+  },
+  {
+    "id": 673422,
+    "title": "Peanut Butter Yogurt Snack Dip",
+    "image": "https://img.spoonacular.com/recipes/673422-312x231.jpg",
+    "ingredients": [
+      {
+        "name": "creamy peanut butter",
+        "display": "⅔ cup creamy peanut butter"
+      },
+      {
+        "name": "ground cinnamon",
+        "display": "¼ teaspoon ground cinnamon"
+      },
+      {
+        "name": "honey",
+        "display": "1 teaspoon honey"
+      },
+      {
+        "name": "vanilla yogurt",
+        "display": "½ cup vanilla yogurt"
+      }
+    ]
+  },
+  {
+    "id": 636292,
+    "title": "Brown Rice Mushroom Pilaf",
+    "image": "https://img.spoonacular.com/recipes/636292-312x231.jpg",
+    "ingredients": [
+      {
+        "name": "onion",
+        "display": "1 large onion, chopped"
+      },
+      {
+        "name": "brown rice",
+        "display": "1 cup brown rice"
+      },
+      {
+        "name": "mushrooms",
+        "display": "1 cup sliced fresh mushrooms (I used small-size champignons; don't use canned mushrooms because they're absolutely tasteless.)"
+      },
+      {
+        "name": "unrefined sunflower oil",
+        "display": "1 tbsp unrefined sunflower oil"
+      },
+      {
+        "name": "water",
+        "display": "2 cups water"
+      },
+      {
+        "name": "sea salt",
+        "display": "sea salt, to taste"
+      },
+      {
+        "name": "ground pepper",
+        "display": "1/3 tsp ground pepper"
+      }
+    ]
+  }
+]

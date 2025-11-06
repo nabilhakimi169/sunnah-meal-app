@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sunnah Meal Application</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="logo">🍴</div>
+    <h1 class="app-title">Sunnah Meal Application</h1>
+    <nav class="nav-buttons">
+      <button id="about-btn" class="nav-btn">About</button>
+      <button id="main-btn" class="nav-btn active">Search Meal</button>
+      <button id="planner-btn" class="nav-btn">Meal Planner</button>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <!-- MAIN PAGE -->
+    <section id="main-page" class="page">
+      <div class="search-card">
+        <h2>Search for Sunnah Meals</h2>
+        <form id="search-form" class="search-form" onsubmit="return false;">
+          <input id="ingredient-input" class="search-input" placeholder="Enter ingredient(s), e.g. chicken, rice" />
+          <button id="search-btn" class="primary-btn">Search</button>
+        </form>
+      </div>
+
+      <div id="meal-results" class="results-grid-empty">
+        <!-- meal cards injected here -->
+      </div>
+    </section>
+
+    <!-- PLANNER PAGE -->
+    <section id="planner-page" class="page hidden">
+      <div class="planner-controls">
+        <label for="day-select">Choose Day</label>
+        <select id="day-select">
+          <option value="">-- Select Day --</option>
+          <option>Monday</option><option>Tuesday</option><option>Wednesday</option>
+          <option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option>
+        </select>
+
+        <select id="meal-select">
+          <option value="">-- Choose a saved meal --</option>
+         </select>
+
+        <button id="add-meal-btn" class="primary-btn">Add to Planner</button>
+      </div>
+
+      <table id="meal-table" class="planner-table">
+        <thead>
+          <tr><th>Day</th><th>Meal Title</th><th>Image</th><th>Actions</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <!-- ===== ABOUT PAGE ===== -->
+    <section id="about-page" class="hidden">
+      <div class="container">
+        <div class="about-card">
+          <h2>About Sunnah Meal</h2>
+          <p>
+            The <strong>Sunnah Meal Application</strong> helps users discover and plan meals 
+            inspired by the foods and dietary habits practiced by Prophet Muhammad ﷺ.
+            These meals promote balance, simplicity, and gratitude to Allah for His blessings.
+          </p>
+        </div>
+
+        <div class="about-card">
+          <h2>Hadith & Qur'an References About Sunnah Foods</h2>
+
+          <blockquote class="about-quote">
+            <p>
+              “The son of Adam does not fill any vessel worse than his stomach. 
+              It is sufficient for the son of Adam to eat a few mouthfuls to keep his back straight...”
+            </p>
+            <footer>— Prophet Muhammad ﷺ (Sunan al-Tirmidhi, 2380)</footer>
+          </blockquote>
+
+          <blockquote class="about-quote">
+            <p>
+              “Then let mankind look at his food — how We poured down water in torrents, 
+              then We broke open the earth, splitting [it with sprouts], and caused to grow within it 
+              grain and grapes and clover plants...”
+            </p>
+            <footer>— Surah Abasa (80:24–32)</footer>
+          </blockquote>
+
+          <blockquote class="about-quote">
+            <p>
+              “Eat and drink, but do not be excessive. Indeed, He likes not those who commit excess.”
+            </p>
+            <footer>— Surah Al-A‘raf (7:31)</footer>
+          </blockquote>
+        </div>
+
+        <div class="about-card">
+          <h2>Contact Us</h2>
+          <p>For feedback or questions, contact us at:</p>
+          <ul class="contact-list">
+            <li><a href="tel:0123456789">📞 019-4571471</a></li>
+            <li><a href="tel:0112234456">📞 011-2234456</a></li>
+            <li><a href="tel:0198765432">📞 019-8765432</a></li>
+          </ul>
+        </div>
+        <footer class="footer">
+          <p>© 2025 Sunnah Meal Application — Inspired by Islamic principles of halal & tayyib living.</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- FULL-SCREEN DETAIL MODAL (hidden by default) -->
+  <div id="detail-overlay" class="detail-overlay hidden" role="dialog" aria-hidden="true">
+    <div class="detail-panel">
+      <button id="detail-close" class="detail-close">✖</button>
+      <div class="detail-inner">
+        <aside class="detail-left">
+          <img id="detail-image" src="" alt="Meal image" />
+          <h2 id="detail-name"></h2>
+          <div id="detail-instructions" class="detail-instructions"></div>
+        </aside>
+        <section class="detail-right">
+          <h3 class="detail-title">Used Ingredients</h3>
+          <ul id="detail-used" class="detail-list"></ul>
+
+          <h3 class="detail-title">Missed Ingredients</h3>
+          <ul id="detail-missed" class="detail-list"></ul>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="home.js"></script>
+</body>
+</html>
